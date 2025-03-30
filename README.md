@@ -1,6 +1,6 @@
 # 🏆 Teste Android
 
-![Aiko](imagens/aiko.png)
+![Aiko](app/src/main/res/mipmap-hdpi/aiko.png)
 
 Neste desafio, iremos avaliar seu conhecimento técnico e a metodologia aplicada no desenvolvimento de aplicações Android nativas.  
 
